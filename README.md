@@ -98,7 +98,7 @@ python -m venv venv
 venv\Scripts\activate
 ```
 
-** macOS / Linux:**
+**macOS / Linux:**
 
 ```bash
 python3 -m venv venv
@@ -178,7 +178,6 @@ Before deploying this project publicly:
 - Do not use Flask's development server or `debug=True` in production.
 - Review database access controls and ensure that user-submitted content is handled safely.
 - Protect the admin role assignment process. The registration route currently creates regular users; it does not provide an admin-creation workflow.
-- Review the bundled database before publishing it, because it may contain existing user or article records.
 - Do not commit real credentials, private data, or production database files to a public repository.
 
 ## Limitations
