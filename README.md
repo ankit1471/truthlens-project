@@ -39,16 +39,14 @@ truthlens-project/
 ├── model.pkl
 ├── vectorizer.pkl
 ├── requirements.txt
-├── instance/
-│   └── users.db
+├── .gitignore
 ├── templates/
 │   ├── base.html
 │   ├── index.html
 │   ├── about.html
 │   ├── login.html
 │   ├── register.html
-│   ├── admin.html
-│   └── Untitled-1.ipynb
+│   └── admin.html
 ├── True.csv
 ├── Fake.csv
 ├── business_data.csv
